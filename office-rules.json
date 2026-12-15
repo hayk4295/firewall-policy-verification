@@ -1,0 +1,5 @@
+[
+  {"name": "block quarantined desk", "action": "deny", "protocol": "any", "source": "192.0.2.25/32", "destination": "any"},
+  {"name": "allow staff portal", "action": "allow", "protocol": "tcp", "source": "192.0.2.0/24", "destination": "198.51.100.10/32", "destination_ports": [443]},
+  {"name": "allow lab IPv6 diagnostics", "action": "allow", "protocol": "icmp", "source": "2001:db8:1::/64", "destination": "2001:db8:2::10/128"}
+]

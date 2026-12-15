@@ -1,0 +1,7 @@
+[
+  {"name": "staff can reach portal HTTPS", "protocol": "tcp", "source": "192.0.2.12", "destination": "198.51.100.10", "destination_port": 443, "expected": "allow"},
+  {"name": "quarantine beats broader staff rule", "protocol": "tcp", "source": "192.0.2.25", "destination": "198.51.100.10", "destination_port": 443, "expected": "deny"},
+  {"name": "staff plain HTTP stays blocked", "protocol": "tcp", "source": "192.0.2.12", "destination": "198.51.100.10", "destination_port": 80, "expected": "deny"},
+  {"name": "guest portal access stays blocked", "protocol": "tcp", "source": "203.0.113.10", "destination": "198.51.100.10", "destination_port": 443, "expected": "deny"},
+  {"name": "IPv6 diagnostics allowed", "protocol": "icmp", "source": "2001:db8:1::9", "destination": "2001:db8:2::10", "expected": "allow"}
+]
